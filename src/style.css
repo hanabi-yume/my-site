@@ -1,0 +1,612 @@
+
+
+html, body {
+    margin: 0;
+    padding: 0;
+    background: #e6e6e6;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #333;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+
+
+.site {
+    width: 1200px;
+    margin: 0 auto;
+    background: #ffffff;
+    overflow: hidden;
+    position: relative;
+}
+
+
+
+.container {
+    width: 1140px;
+    margin: 0 auto;
+}
+
+.header {
+    background: #f2f2f2;
+    padding: 20px 0;
+}
+
+.header__wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.logo img {
+    width: 45px;
+}
+
+
+.nav a {
+    margin-left: 35px;
+    text-decoration: none;
+    color: #555;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.nav a:hover,
+.nav a.active {
+    color: #2ea3db;
+}
+.logo-blue {
+    color: #2ea3db;
+}
+
+.logo-red {
+    color: #ff5a7a;
+}
+
+
+
+/* SLIDER */
+.slider {
+    width: 100%;
+    max-width: 1400px;
+    height: 600px;
+    margin: 0 auto;
+    position: relative;
+    overflow: hidden;
+}
+
+.slide {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: none;
+}
+
+.slide.active {
+    display: block;
+}
+
+
+.slider-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.45);
+    pointer-events: none;
+}
+
+.slider-content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: white;
+    width: 80%;
+}
+
+.slider-content h1 {
+    font-size: 36px;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+.slider-content p {
+    font-size: 16px;
+    margin-bottom: 25px;
+}
+
+.btn-white-outline {
+    background: transparent;
+    border: 2px solid white;
+    padding: 12px 35px;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-white-outline:hover {
+    background: white;
+    color: #333;
+}
+
+
+/*СТРЕЛКИ */
+
+.prev,
+.next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+
+    width: 50px;
+    height: 50px;
+
+    border: 2px solid white;
+    background: transparent;
+
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.prev:hover,
+.next:hover {
+    background: white;
+    color: #333;
+}
+
+.prev {
+    left: 30px;
+}
+
+.next {
+    right: 30px;
+}
+
+/*gbbtrehetrh*/
+.advantages {
+    padding: 90px 0;
+    background: #f2f2f2;
+}
+
+.grid-3 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 60px 40px;
+}
+
+.adv-item {
+    text-align: center;
+}
+
+.adv-item img {
+    width: 70px;
+    margin: 0 auto 25px;
+}
+
+.adv-item h3 {
+    font-size: 16px;
+    color: #2ea3db;
+    margin-bottom: 15px;
+}
+
+.adv-item p {
+    font-size: 14px;
+    color: #666;
+}
+
+
+
+.cta {
+    background: #2ea3db;
+    padding: 40px 0;
+    color: white;
+}
+
+.cta-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.btn-white {
+    background: transparent;
+    border: 2px solid white;
+    padding: 10px 30px;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+
+
+.works {
+    padding: 90px 0;
+}
+
+.section-title {
+    font-size: 22px;
+    color: #2ea3db;
+    margin-bottom: 40px;
+}
+
+.section-title::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 3px;
+    background: #ff5a7a;
+    margin-top: 8px;
+}
+
+.works img {
+    width: 100%;
+    border: 3px solid #f2f2f2;
+}
+
+
+
+.stats {
+    background: #2ea3db;
+    color: white;
+    padding: 60px 0;
+    text-align: center;
+}
+
+.grid-4 {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+}
+
+.stats h2 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+
+
+.news {
+    padding: 90px 0;
+    background: #f7f7f7;
+}
+
+.news-card {
+    display: flex;
+    gap: 25px;
+    padding: 20px 40px;
+
+
+}
+
+.news-card img {
+    width: 220px;
+}
+
+
+
+.contact {
+    padding: 90px 0;
+    background: #f2f2f2;
+}
+
+.contact-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+}
+
+.contact input,
+.contact textarea {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #2ea3db;
+    margin-bottom: 20px;
+}
+
+.contact textarea {
+    height: 160px;
+    resize: none;
+}
+
+.btn-blue {
+    background: #2ea3db;
+    border: none;
+    padding: 12px;
+    width: 100%;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+}
+
+.footer h4 {
+    margin-bottom: 20px;
+    color: #2ea3db;
+}
+
+.footer {
+    background: #333;
+    color: white;
+    padding: 70px 0 0;
+}
+
+.footer-bottom {
+    background: #000;
+    text-align: center;
+    padding: 20px 0;
+    font-size: 13px;
+    color: #777;
+}
+
+.news-card a {
+    color: #2ea3db;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.news-card a:hover {
+    text-decoration: underline;
+}
+.footer i {
+    color: #2ea3db;
+    margin-right: 8px;
+}
+.footer-contact {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.footer-contact img {
+    width: 16px;
+    height: 16px;
+}
+
+/*бреееед всякеий*/
+.stats .grid-4 > div {
+    position: relative;
+}
+
+.stats h2 {
+    font-size: 36px;
+    margin-bottom: 15px;
+    position: relative;
+}
+
+.stats h2::after {
+    content: "";
+    display: block;
+    width: 40px;
+    height: 3px;
+    background: white;
+    margin: 12px auto 0;
+}
+
+
+.news-hero {
+    position: relative;
+    height: 400px;
+    overflow: hidden;
+}
+
+.news-hero img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.news-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.45);
+}
+
+.news-hero-content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    text-align: center;
+}
+ .news-hero-content {
+    width: 900px;
+    max-width: 90%;
+    margin: 0 auto;
+}
+
+.news-hero-content h1 {
+    font-size: 34px;
+    font-weight: 600;
+    margin-bottom: 10px;
+    white-space: nowrap;
+
+}
+
+
+.news-content {
+    padding: 90px 0;
+    background-color: #f2f2f2;
+}
+
+.news-content p {
+    margin-bottom: 15px;
+    font-size: 14px;
+    color: #555;
+}
+
+.news-other {
+    padding: 90px 0;
+    background: #ffffff;
+    
+
+}
+
+.news-card a {
+    color: #2ea3db;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.news-card a:hover {
+    text-decoration: underline;
+}
+
+
+.news-other-row {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 40px;
+    
+}
+
+.news-other-row .news-card {
+    width: 540px;
+    background-color: #f2f2f2;
+    
+    
+}
+
+
+.news-subtitle {
+    font-weight: 700;
+    margin-top: 25px;
+    margin-bottom: 8px;
+    color: #333;
+}
+
+/*НОВОСТИ */
+
+.news-row {
+    display: flex;
+    gap: 40px;
+}
+
+.news-row .news-card {
+    flex: 1;
+    background: #f7f7f7;
+    padding: 20px;
+    display: flex;
+    gap: 20px;
+
+}
+
+.news-row .news-card img {
+    width: 220px;
+}
+
+.news-row .news-card a {
+    color: #2ea3db;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+
+.home-news {
+    padding: 90px 0;
+
+}
+
+.home-news .container {
+    display: block;
+}
+
+.home-news-row {
+    display: flex;
+    justify-content: space-between;
+}
+
+.home-news-card {
+    width: 540px; 
+    display: flex;
+    gap: 25px;
+    background-color: #f2f2f2;
+    padding: 30px;
+}
+
+.home-news-card img {
+    width: 220px;
+    height: auto;
+}
+
+.home-news-card p {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 10px;
+}
+
+.home-news-card b {
+    font-weight: 700;
+    color: #333;
+}
+
+.home-news-card a {
+    color: #2ea3db;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+
+.news-card div {
+    display: flex;
+    flex-direction: column;
+}
+
+.news-card a {
+    margin-top: auto;
+    align-self: flex-end;
+}
+.home-news-card {
+    display: flex;
+    gap: 25px;
+}
+
+.home-news-card > div {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.home-news-card a {
+    margin-top: auto;
+    align-self: flex-end;
+}
