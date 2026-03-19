@@ -15,7 +15,7 @@ img {
     max-width: 100%;
 }
 
-/* LAYOUT */
+
 
 .site {
     width: 1200px;
@@ -30,7 +30,7 @@ img {
     margin: 0 auto;
 }
 
-/* HEADER */
+
 
 .header {
     background: #f2f2f2;
@@ -76,7 +76,7 @@ img {
     color: #2ea3db;
 }
 
-/* SLIDER */
+
 
 .slider {
     width: 100%;
@@ -145,7 +145,7 @@ img {
     color: #333;
 }
 
-/* ARROWS */
+
 
 .prev,
 .next {
@@ -175,7 +175,7 @@ img {
 .prev { left: 30px; }
 .next { right: 30px; }
 
-/* ADVANTAGES */
+
 
 .advantages {
     padding: 90px 0;
@@ -208,7 +208,7 @@ img {
     color: #666;
 }
 
-/* CTA */
+
 
 .cta {
     background: #2ea3db;
@@ -231,7 +231,7 @@ img {
     cursor: pointer;
 }
 
-/* WORKS */
+
 
 .works {
     padding: 90px 0;
@@ -257,7 +257,6 @@ img {
     border: 3px solid #f2f2f2;
 }
 
-/* STATS */
 
 .stats {
     background: #2ea3db;
@@ -291,7 +290,7 @@ img {
     margin: 12px auto 0;
 }
 
-/* NEWS */
+
 
 .news {
     padding: 90px 0;
@@ -325,7 +324,7 @@ img {
     text-decoration: underline;
 }
 
-/* CONTACT */
+
 
 .contact {
     padding: 90px 0;
@@ -361,7 +360,6 @@ img {
     cursor: pointer;
 }
 
-/* FOOTER */
 
 .footer {
     background: #333;
@@ -405,7 +403,7 @@ img {
     color: #777;
 }
 
-/* HERO NEWS */
+
 
 .news-hero {
     position: relative;
@@ -447,7 +445,7 @@ img {
     white-space: nowrap;
 }
 
-/* NEWS PAGE */
+
 
 .news-content {
     padding: 90px 0;
@@ -483,7 +481,6 @@ img {
     color: #333;
 }
 
-/* HOME NEWS */
 
 .home-news {
     padding: 90px 0;
