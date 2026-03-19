@@ -1,5 +1,3 @@
-
-
 html, body {
     margin: 0;
     padding: 0;
@@ -17,7 +15,7 @@ img {
     max-width: 100%;
 }
 
-
+/* LAYOUT */
 
 .site {
     width: 1200px;
@@ -27,12 +25,12 @@ img {
     position: relative;
 }
 
-
-
 .container {
     width: 1140px;
     margin: 0 auto;
 }
+
+/* HEADER */
 
 .header {
     background: #f2f2f2;
@@ -57,6 +55,13 @@ img {
     width: 45px;
 }
 
+.logo-blue {
+    color: #2ea3db;
+}
+
+.logo-red {
+    color: #ff5a7a;
+}
 
 .nav a {
     margin-left: 35px;
@@ -70,17 +75,9 @@ img {
 .nav a.active {
     color: #2ea3db;
 }
-.logo-blue {
-    color: #2ea3db;
-}
-
-.logo-red {
-    color: #ff5a7a;
-}
-
-
 
 /* SLIDER */
+
 .slider {
     width: 100%;
     max-width: 1400px;
@@ -101,7 +98,6 @@ img {
 .slide.active {
     display: block;
 }
-
 
 .slider-overlay {
     position: absolute;
@@ -149,29 +145,23 @@ img {
     color: #333;
 }
 
-
-/*СТРЕЛКИ */
+/* ARROWS */
 
 .prev,
 .next {
     position: absolute;
     top: 50%;
     transform: translateY(-50%);
-
     width: 50px;
     height: 50px;
-
     border: 2px solid white;
     background: transparent;
-
     color: white;
     font-size: 22px;
     font-weight: bold;
-
     display: flex;
     align-items: center;
     justify-content: center;
-
     cursor: pointer;
     transition: 0.3s;
 }
@@ -182,15 +172,11 @@ img {
     color: #333;
 }
 
-.prev {
-    left: 30px;
-}
+.prev { left: 30px; }
+.next { right: 30px; }
 
-.next {
-    right: 30px;
-}
+/* ADVANTAGES */
 
-/*gbbtrehetrh*/
 .advantages {
     padding: 90px 0;
     background: #f2f2f2;
@@ -222,7 +208,7 @@ img {
     color: #666;
 }
 
-
+/* CTA */
 
 .cta {
     background: #2ea3db;
@@ -245,7 +231,7 @@ img {
     cursor: pointer;
 }
 
-
+/* WORKS */
 
 .works {
     padding: 90px 0;
@@ -271,7 +257,7 @@ img {
     border: 3px solid #f2f2f2;
 }
 
-
+/* STATS */
 
 .stats {
     background: #2ea3db;
@@ -286,12 +272,26 @@ img {
     gap: 40px;
 }
 
-.stats h2 {
-    font-size: 36px;
-    margin-bottom: 10px;
+.stats .grid-4 > div {
+    position: relative;
 }
 
+.stats h2 {
+    font-size: 36px;
+    margin-bottom: 15px;
+    position: relative;
+}
 
+.stats h2::after {
+    content: "";
+    display: block;
+    width: 40px;
+    height: 3px;
+    background: white;
+    margin: 12px auto 0;
+}
+
+/* NEWS */
 
 .news {
     padding: 90px 0;
@@ -302,15 +302,30 @@ img {
     display: flex;
     gap: 25px;
     padding: 20px 40px;
-
-
 }
 
 .news-card img {
     width: 220px;
 }
 
+.news-card div {
+    display: flex;
+    flex-direction: column;
+}
 
+.news-card a {
+    color: #2ea3db;
+    font-weight: 600;
+    text-decoration: none;
+    margin-top: auto;
+    align-self: flex-end;
+}
+
+.news-card a:hover {
+    text-decoration: underline;
+}
+
+/* CONTACT */
 
 .contact {
     padding: 90px 0;
@@ -346,7 +361,13 @@ img {
     cursor: pointer;
 }
 
+/* FOOTER */
 
+.footer {
+    background: #333;
+    color: white;
+    padding: 70px 0 0;
+}
 
 .footer-grid {
     display: grid;
@@ -359,33 +380,11 @@ img {
     color: #2ea3db;
 }
 
-.footer {
-    background: #333;
-    color: white;
-    padding: 70px 0 0;
-}
-
-.footer-bottom {
-    background: #000;
-    text-align: center;
-    padding: 20px 0;
-    font-size: 13px;
-    color: #777;
-}
-
-.news-card a {
-    color: #2ea3db;
-    font-weight: 600;
-    text-decoration: none;
-}
-
-.news-card a:hover {
-    text-decoration: underline;
-}
 .footer i {
     color: #2ea3db;
     margin-right: 8px;
 }
+
 .footer-contact {
     display: flex;
     align-items: center;
@@ -398,26 +397,15 @@ img {
     height: 16px;
 }
 
-/*бреееед всякеий*/
-.stats .grid-4 > div {
-    position: relative;
+.footer-bottom {
+    background: #000;
+    text-align: center;
+    padding: 20px 0;
+    font-size: 13px;
+    color: #777;
 }
 
-.stats h2 {
-    font-size: 36px;
-    margin-bottom: 15px;
-    position: relative;
-}
-
-.stats h2::after {
-    content: "";
-    display: block;
-    width: 40px;
-    height: 3px;
-    background: white;
-    margin: 12px auto 0;
-}
-
+/* HERO NEWS */
 
 .news-hero {
     position: relative;
@@ -447,8 +435,6 @@ img {
     transform: translate(-50%, -50%);
     color: white;
     text-align: center;
-}
- .news-hero-content {
     width: 900px;
     max-width: 90%;
     margin: 0 auto;
@@ -459,9 +445,9 @@ img {
     font-weight: 600;
     margin-bottom: 10px;
     white-space: nowrap;
-
 }
 
+/* NEWS PAGE */
 
 .news-content {
     padding: 90px 0;
@@ -477,35 +463,18 @@ img {
 .news-other {
     padding: 90px 0;
     background: #ffffff;
-    
-
 }
-
-.news-card a {
-    color: #2ea3db;
-    text-decoration: none;
-    font-weight: 600;
-}
-
-.news-card a:hover {
-    text-decoration: underline;
-}
-
 
 .news-other-row {
     display: flex;
     justify-content: space-between;
     margin-top: 40px;
-    
 }
 
 .news-other-row .news-card {
     width: 540px;
     background-color: #f2f2f2;
-    
-    
 }
-
 
 .news-subtitle {
     font-weight: 700;
@@ -514,36 +483,10 @@ img {
     color: #333;
 }
 
-/*НОВОСТИ */
-
-.news-row {
-    display: flex;
-    gap: 40px;
-}
-
-.news-row .news-card {
-    flex: 1;
-    background: #f7f7f7;
-    padding: 20px;
-    display: flex;
-    gap: 20px;
-
-}
-
-.news-row .news-card img {
-    width: 220px;
-}
-
-.news-row .news-card a {
-    color: #2ea3db;
-    font-weight: 600;
-    text-decoration: none;
-}
-
+/* HOME NEWS */
 
 .home-news {
     padding: 90px 0;
-
 }
 
 .home-news .container {
@@ -565,7 +508,12 @@ img {
 
 .home-news-card img {
     width: 220px;
-    height: auto;
+}
+
+.home-news-card > div {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
 }
 
 .home-news-card p {
@@ -583,30 +531,6 @@ img {
     color: #2ea3db;
     font-weight: 600;
     text-decoration: none;
-}
-
-
-.news-card div {
-    display: flex;
-    flex-direction: column;
-}
-
-.news-card a {
-    margin-top: auto;
-    align-self: flex-end;
-}
-.home-news-card {
-    display: flex;
-    gap: 25px;
-}
-
-.home-news-card > div {
-    display: flex;
-    flex-direction: column;
-    flex: 1;
-}
-
-.home-news-card a {
     margin-top: auto;
     align-self: flex-end;
 }
